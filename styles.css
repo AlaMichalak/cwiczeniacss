@@ -1,0 +1,27 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    color: #2c3e50;
+}
+
+h1,
+h2,
+h3,
+.logo,
+.nav-links a {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* 1. Nawigacja */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2c3e50;
+    padding: 25px 60px;
+}
